@@ -32,3 +32,10 @@ assets/mediapipe/
 .serena/
 .claude/
 .DS_Store
+
+# gizli anahtarlar ve ortam degiskenleri asla depoya girmez
+.env
+.env.*
+*.key
+*.pem
+secrets*
